@@ -1,6 +1,6 @@
 {
   "dealership": "Lougheed Acura",
-  "generated_at": "2026-12-10T03:34:16",
+  "generated_at": "2026-12-10T04:12:39",
   "vehicle_count": 97,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -702,16 +702,6 @@
     },
     {
       "name": "New 2026 Acura ADX Platinum Elite Ain Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/2bba04fac3e5.html",
-      "year": 2026,
-      "make": "Acura",
-      "model": "ADX Platinum Elite Ain Coquitlam, near Vancouver",
-      "condition": "new",
-      "price": 56900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Acura ADX Platinum Elite Ain Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/17ffb6a96c12.html",
       "year": 2026,
       "make": "Acura",
@@ -811,16 +801,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Acura ADX A-Specin Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/cff9039a08cc.html",
-      "year": 2026,
-      "make": "Acura",
-      "model": "ADX A-Specin Coquitlam, near Vancouver",
-      "condition": "new",
-      "price": 53001.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Acura ADX Platinum Elite Ain Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/94ff8d0042c3.html",
       "year": 2026,
@@ -841,18 +821,38 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Acura Integra Elite A-Specin Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/82759d49dbc5.html",
+      "name": "New 2026 Acura MDX A-Specin Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/13ad2046476b.html",
       "year": 2026,
       "make": "Acura",
-      "model": "Integra",
+      "model": "MDX",
       "condition": "new",
-      "price": 50996.0,
+      "price": 75801.0,
       "price_currency": "CAD"
     },
     {
       "name": "New 2026 Acura MDX A-Specin Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/13ad2046476b.html",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/f74394e4a83b.html",
+      "year": 2026,
+      "make": "Acura",
+      "model": "MDX",
+      "condition": "new",
+      "price": 75801.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Acura MDX A-Specin Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/9615618e9e49.html",
+      "year": 2026,
+      "make": "Acura",
+      "model": "MDX",
+      "condition": "new",
+      "price": 75801.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Acura MDX A-Specin Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/new/fc9462ea55eb.html",
       "year": 2026,
       "make": "Acura",
       "model": "MDX",
@@ -877,7 +877,7 @@
       "make": "Acura",
       "model": "RDX",
       "condition": "new",
-      "price": 62851.0,
+      "price": 67851.0,
       "price_currency": "CAD"
     },
     {

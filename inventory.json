@@ -1,6 +1,6 @@
 {
   "dealership": "Lougheed Acura",
-  "generated_at": "2026-11-18T15:26:15",
+  "generated_at": "2026-12-10T03:34:16",
   "vehicle_count": 97,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -27,6 +27,13 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Acura MDX 2019 for salein Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/3207098387fb.html",
+      "condition": "used",
+      "price": 32690.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Acura RDX 2020 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/8ddd72ebd259.html",
       "condition": "used",
@@ -37,21 +44,14 @@
       "name": "Acura RDX 2021 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/f3f802771af8.html",
       "condition": "used",
-      "price": 35690.0,
+      "price": 34990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Acura RDX 2022 for salein Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/63d0aa6ef01a.html",
+      "name": "Honda HR-V 2022 for salein Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/e4d64c3c2599.html",
       "condition": "used",
-      "price": 39690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Acura MDX 2023 for salein Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/404afa311c61.html",
-      "condition": "used",
-      "price": 47690.0,
+      "price": 22690.0,
       "price_currency": "CAD"
     },
     {
@@ -79,7 +79,7 @@
       "name": "Acura RDX 2024 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/7ad727ad5fa6.html",
       "condition": "used",
-      "price": 41990.0,
+      "price": 44690.0,
       "price_currency": "CAD"
     },
     {
@@ -90,10 +90,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Malibu 2024 for salein Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/b3a3f4399b14.html",
+      "name": "Audi Q3 2024 for salein Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/10ccf98e4357.html",
       "condition": "used",
-      "price": 21990.0,
+      "price": 41690.0,
       "price_currency": "CAD"
     },
     {
@@ -118,13 +118,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Highlander 2024 for salein Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/b36df1a4d541.html",
-      "condition": "used",
-      "price": 50490.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Acura ADX 2025 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/49e7e8c86f63.html",
       "condition": "used",
@@ -142,7 +135,7 @@
       "name": "Acura MDX 2025 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/93bf81ec556b.html",
       "condition": "used",
-      "price": 60690.0,
+      "price": 59690.0,
       "price_currency": "CAD"
     },
     {
@@ -171,6 +164,13 @@
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/66840d3f77cb.html",
       "condition": "used",
       "price": 47690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Acura RDX 2026 for salein Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/d059eda00223.html",
+      "condition": "used",
+      "price": 56690.0,
       "price_currency": "CAD"
     },
     {
@@ -211,6 +211,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Acura MDX A-Specin Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/aa2d23269200.html",
+      "year": 2019,
+      "make": "Acura",
+      "model": "MDX",
+      "condition": "used",
+      "price": 32690.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Acura RDX A-Specin Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/62419fc37ee4.html",
       "year": 2020,
@@ -227,27 +237,17 @@
       "make": "Acura",
       "model": "RDX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "condition": "used",
-      "price": 35690.0,
+      "price": 34990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Acura RDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/47715e630423.html",
+      "name": "2022 Honda HR-V Sportin Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/9eef90b8cef5.html",
       "year": 2022,
-      "make": "Acura",
-      "model": "RDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "make": "Honda",
+      "model": "HR-V",
       "condition": "used",
-      "price": 39690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Acura MDX Tech ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!!in Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/0ee649aea0fc.html",
-      "year": 2023,
-      "make": "Acura",
-      "model": "MDX Tech ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!!in Coquitlam, near Vancouver",
-      "condition": "used",
-      "price": 47690.0,
+      "price": 22690.0,
       "price_currency": "CAD"
     },
     {
@@ -281,13 +281,33 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Acura MDX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/59f90e32a44b.html",
+      "year": 2024,
+      "make": "Acura",
+      "model": "MDX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "condition": "used",
+      "price": 51690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Acura MDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/785a8944fbee.html",
+      "year": 2024,
+      "make": "Acura",
+      "model": "MDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "condition": "used",
+      "price": 54690.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Acura RDX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/0b9548d1dd49.html",
       "year": 2024,
       "make": "Acura",
       "model": "RDX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "condition": "used",
-      "price": 44990.0,
+      "price": 44690.0,
       "price_currency": "CAD"
     },
     {
@@ -297,17 +317,7 @@
       "make": "Acura",
       "model": "RDX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!!in Coquitlam, near Vancouver",
       "condition": "used",
-      "price": 46690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Acura RDX Tech. Package ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!!in Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/8f6456839ab1.html",
-      "year": 2024,
-      "make": "Acura",
-      "model": "RDX Tech. Package ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!!in Coquitlam, near Vancouver",
-      "condition": "used",
-      "price": 41990.0,
+      "price": 45849.0,
       "price_currency": "CAD"
     },
     {
@@ -317,7 +327,7 @@
       "make": "Acura",
       "model": "RDX",
       "condition": "used",
-      "price": 45990.0,
+      "price": 45690.0,
       "price_currency": "CAD"
     },
     {
@@ -327,7 +337,7 @@
       "make": "Acura",
       "model": "RDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "condition": "used",
-      "price": 51690.0,
+      "price": 50690.0,
       "price_currency": "CAD"
     },
     {
@@ -361,23 +371,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Malibu 1LTin Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/89733e6db4a1.html",
+      "name": "2024 Audi Q3 Technikin Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/4dec4f948485.html",
       "year": 2024,
-      "make": "Chevrolet",
-      "model": "Malibu",
+      "make": "Audi",
+      "model": "Q3",
       "condition": "used",
-      "price": 21990.0,
+      "price": 41690.0,
       "price_currency": "CAD"
     },
     {
       "name": "2024 Honda CR-V Hybrid Ex-Lin Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/58f60427e0d8.html",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/7a0060dd0d5c.html",
       "year": 2024,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 39690.0,
+      "price": 32690.0,
       "price_currency": "CAD"
     },
     {
@@ -391,16 +401,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota Highlander Limitedin Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/cab2ee2ce38d.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Highlander",
-      "condition": "used",
-      "price": 50490.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Acura ADX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/39fc41391a59.html",
       "year": 2025,
@@ -408,16 +408,6 @@
       "model": "ADX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "condition": "used",
       "price": 45690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Acura ADX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
-      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/27ab32994b90.html",
-      "year": 2025,
-      "make": "Acura",
-      "model": "ADX A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
-      "condition": "used",
-      "price": 39990.0,
       "price_currency": "CAD"
     },
     {
@@ -448,6 +438,16 @@
       "model": "Integra Elite A-Spec ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
       "condition": "used",
       "price": 38690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Acura RDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/4cfe95d619a4.html",
+      "year": 2025,
+      "make": "Acura",
+      "model": "RDX Platinum Elite ACURA CERTIFIED 7YR/ 160000 KMS WARRANTY!!in Coquitlam, near Vancouver",
+      "condition": "used",
+      "price": 54690.0,
       "price_currency": "CAD"
     },
     {

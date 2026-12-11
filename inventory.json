@@ -1,6 +1,6 @@
 {
   "dealership": "Lougheed Acura",
-  "generated_at": "2026-12-10T04:12:39",
+  "generated_at": "2026-12-11T00:43:46",
   "vehicle_count": 97,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -23,7 +23,7 @@
       "name": "Ford Mustang 2016 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/3f0d85f91170.html",
       "condition": "used",
-      "price": 34990.0,
+      "price": 34480.0,
       "price_currency": "CAD"
     },
     {
@@ -156,7 +156,7 @@
       "name": "Ford Transit Cargo Van 2025 for salein Coquitlam, near Vancouver",
       "url": "https://willyml1979-dotcom.github.io/lougheed-acura-mirror/used/14baca385492.html",
       "condition": "used",
-      "price": 48690.0,
+      "price": 48480.0,
       "price_currency": "CAD"
     },
     {
@@ -207,7 +207,7 @@
       "make": "Ford",
       "model": "Mustang",
       "condition": "used",
-      "price": 34990.0,
+      "price": 34480.0,
       "price_currency": "CAD"
     },
     {
@@ -507,7 +507,7 @@
       "make": "Ford",
       "model": "Transit Cargo",
       "condition": "used",
-      "price": 48690.0,
+      "price": 48480.0,
       "price_currency": "CAD"
     },
     {
